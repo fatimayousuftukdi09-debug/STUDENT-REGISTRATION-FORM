@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration form</title>
+</head>
+<body>
+    <h1 ><center>STUDENT REGISTRATION FORM</center></h1>
+    
+<form action="#" method="post" enctype="multipart/form-data">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Name"><br><br>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Username"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Password"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Email""><br><br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Phone"><br><br>
+
+        <label for="website">Website:</label>
+        <input type="url" id="website" name="website" placeholder="Website"><br><br>
+
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search" placeholder="Search"><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="120" placeholder="Age"><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label for="month">Month:</label>
+        <input type="month" id="month" name="month"><br><br>
+
+        <label for="week">Week:</label>
+        <input type="week" id="week" name="week"><br><br>
+
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time"><br><br>
+
+        <label for="datetime">Date & Time:</label>
+        <input type="datetime-local" id="datetime" name="datetime"><br><br>
+
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color"><br><br>
+
+        <label for="range">Range:</label>
+        <input type="range" id="range" name="range" min="0" max="100"><br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender</legend>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Hobbies</legend>
+
+        <input type="checkbox" id="reading" name="hobby" value="Reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="sports" name="hobby" value="Sports">
+        <label for="sports">Sports</label>
+
+        <input type="checkbox" id="music" name="hobby" value="Music">
+        <label for="music">Music</label>
+    </fieldset>
+
+    <br>
+
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+        <option>Select Country</option>
+        <option>Pakistan</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+    </select>
+
+    <br><br>
+
+    <label for="skills">Skills:</label>
+    <select id="skills" name="skills" multiple>
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JavaScript</option>
+        <option>Python</option>
+    </select>
+
+    <br><br>
+
+    <label for="city">City:</label>
+    <input list="cities" id="city" name="city">
+
+    <datalist id="cities">
+        <option value="Karachi">
+        <option value="Lahore">
+        <option value="Islamabad">
+        <option value="Quetta">
+    </datalist>
+
+    <br><br>
+
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="4" cols="40" placeholder="Address"></textarea>
+
+    <br><br>
+
+    <label for="file">Upload File:</label>
+    <input type="file" id="file" name="file">
+
+    <br><br>
+
+    <input type="hidden" name="userid" value="123">
+
+    <label for="progress">Progress:</label>
+    <progress id="progress" value="60" max="100"></progress>
+
+    <br><br>
+
+    <label for="meter">Meter:</label>
+    <meter id="meter" value="7" min="0" max="10"></meter>
+
+    <br><br>
+
+    <output>Output Example</output>
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+    <input type="button" value="Button">
+
+</form>
+
+</body>
+</html>
